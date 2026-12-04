@@ -17,7 +17,7 @@ const d = r.data;
 const imatgeCompartir = foto ? (await getImage({ src: foto, width: 1200, format: 'jpg' })).src : undefined;
 const descripcio = `${etiquetaTipus(r)} · ${d.racions} racions · ${d.categoria}`;
 ---
-<Base title={`${d.titol} · Cuina amb mi`} description={descripcio} imatge={imatgeCompartir}>
+<Base title={`${d.titol} · Cuina amb el Nil`} description={descripcio} imatge={imatgeCompartir}>
   <main>
     <a class="back" href={url()}>← Receptes</a>
 
@@ -142,7 +142,7 @@ const descripcio = `${etiquetaTipus(r)} · ${d.racions} racions · ${d.categoria
   const compartir = document.getElementById('compartir')!;
   const copiat = document.getElementById('copiat')!;
   compartir.addEventListener('click', async () => {
-    const dades = { title: `${compartir.dataset.titol} · Cuina amb mi`, url: location.href.split('#')[0] };
+    const dades = { title: `${compartir.dataset.titol} · Cuina amb el Nil`, url: location.href.split('#')[0] };
     if (navigator.share) {
       try {
         await navigator.share(dades);

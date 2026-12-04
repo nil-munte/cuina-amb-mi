@@ -1,4 +1,4 @@
-# Cuina amb mi
+# Cuina amb el Nil
 
 Les receptes que he cuinat i aquelles en què he participat, amb fotos de cada pas.
 

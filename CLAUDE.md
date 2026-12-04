@@ -1,4 +1,4 @@
-# Cuina amb mi
+# Cuina amb el Nil
 
 Web de receptes personal. Astro + GitHub Pages: https://nil-munte.github.io/cuina-amb-mi/
 

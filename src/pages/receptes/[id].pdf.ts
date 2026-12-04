@@ -144,7 +144,7 @@ export const GET: APIRoute = async ({ props }) => {
   // Peu de pàgina: nom del lloc i número de pàgina.
   const pags = e.doc.getPages();
   pags.forEach((p, i) => {
-    const peu = 'Cuina amb mi · Nil Munté Guerrero';
+    const peu = 'Cuina amb el Nil · Nil Munté Guerrero';
     const num = `${i + 1} / ${pags.length}`;
     p.drawText(peu, { x: MARGE, y: 30, size: 8, font: e.regular, color: GRIS });
     p.drawText(num, { x: AMPLE - MARGE - e.regular.widthOfTextAtSize(num, 8), y: 30, size: 8, font: e.regular, color: GRIS });
