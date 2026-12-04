@@ -1,6 +1,6 @@
 ---
 titol: Codonyat
-data: 2026-12-04
+data: 2026-11-27
 tipus: feta
 racions: 2
 categoria: Postres
@@ -14,7 +14,7 @@ video:
 Codonyat casolà, fet només amb codony, sucre i una mica de llimona.
 
 ## Ingredients
-- 3 codonys
+- 3 codonys (de Fontdepou)
 - Aigua, la necessària per cobrir-los
 - El suc de ½ llimona
 - Sucre: el 80 % del pes de la polpa de codony (sempre el 80 %)
