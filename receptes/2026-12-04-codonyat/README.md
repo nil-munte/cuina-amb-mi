@@ -2,7 +2,7 @@
 titol: Codonyat
 data: 2026-12-04
 tipus: feta
-racions: 6
+racions: 2
 categoria: Postres
 video:
 ---
@@ -11,7 +11,7 @@ video:
 
 ![Codonyat en una cassola de ceràmica, amb una llesca tallada](fotos/portada.webp)
 
-Pasta de codony casolana, feta només amb codony, sucre i una mica de llimona.
+Codonyat casolà, fet només amb codony, sucre i una mica de llimona.
 
 ## Ingredients
 - 3 codonys
@@ -35,3 +35,4 @@ Pasta de codony casolana, feta només amb codony, sucre i una mica de llimona.
 
 ## Notes
 - La proporció de sucre és sempre el 80 % del pes de la polpa: amb 1.000 g de polpa, 800 g de sucre.
+- Amb 3 codonys surten dues cassoletes de ceràmica.
