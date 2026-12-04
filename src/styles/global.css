@@ -1,4 +1,4 @@
-/* Cuina amb mi · Llibreta neta
+/* Cuina amb el Nil · Llibreta neta
    Fons de llibreta de quadrícula amb marge vermell; cada bloc és una nota clavada amb xinxeta.
    Només dos motius decoratius (quadrícula + marge, i xinxetes). Res inclinat.
    Groc només per al post-it de recomanacions i notes. Vermell = «Feta per mi», blau tinta = «Hi he participat». */
@@ -155,7 +155,7 @@ main { display: grid; gap: 32px; min-width: 0; border-left: 2px solid var(--acc)
     @top-left { content: ""; }
     @top-center { content: ""; }
     @top-right { content: ""; }
-    @bottom-left { content: "Cuina amb mi · Nil Munté Guerrero"; font: 8pt "Atkinson Hyperlegible", sans-serif; color: #666; }
+    @bottom-left { content: "Cuina amb el Nil · Nil Munté Guerrero"; font: 8pt "Atkinson Hyperlegible", sans-serif; color: #666; }
     @bottom-right { content: counter(page) " / " counter(pages); font: 8pt "Atkinson Hyperlegible", sans-serif; color: #666; }
   }
   body { background: #fff; color: #000; font-size: 11pt; }
