@@ -14,7 +14,7 @@ video:
 Codonyat casolà, fet només amb codony, sucre i una mica de llimona.
 
 ## Ingredients
-- 3 codonys (de Fontdepou)
+- 3 codonys
 - Aigua, la necessària per cobrir-los
 - El suc de ½ llimona
 - Sucre: el 80 % del pes de la polpa de codony (sempre el 80 %)
@@ -36,3 +36,4 @@ Codonyat casolà, fet només amb codony, sucre i una mica de llimona.
 ## Notes
 - La proporció de sucre és sempre el 80 % del pes de la polpa: amb 1.000 g de polpa, 800 g de sucre.
 - Amb 3 codonys surten dues cassoletes de ceràmica.
+- Els codonys són de Fontdepou.
