@@ -56,7 +56,4 @@ Pollastre marinat amb iogurt i espècies, cuit en una salsa cremosa de tomàquet
 6. Ho podem servir amb arròs basmati i naan, i acabar amb un fil de iogurt o nata i herbes picades.
 
 ## Notes
-- Paula dona aquestes quantitats per a 6-8 persones.
-
-## Inspiració
-- [Butter Chicken Masala, de Paula's Apron](https://paulasapron.com/butter-chicken-masala/)
+- Les quantitats donen per a 6-8 racions, segons la mida de les porcions.
